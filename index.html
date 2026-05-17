@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age to Drive Checker</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Check Your Driving Eligibility</h1>
+        <input type="text" id="inputTag" placeholder="Enter your age">
+        <button onclick="check()">Check</button>
+        <p id="outputTag"></p>
+    </div>
+</body>
+</html>
+<script>
+    let inputElement = document.getElementById('inputTag')
+    let outputElement = document.getElementById('outputTag')
+    function check() {
+        let ageTyped = Number(inputElement.value)
+        let yearsLeft = 18 - ageTyped
+        
+        
+        if (ageTyped >= 18) {
+            outputElement.innerHTML = 'You are old enough to drive'
+        } else {
+            outputElement.innerHTML = `${'You are left with'} ${yearsLeft} ${'years to drive.'}`
+        }
+    }
+</script>

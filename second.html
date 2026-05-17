@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="second.css">
+</head>
+
+<body>
+    <main class="container">
+        <h1>Age Comparison</h1>
+        <input type="text" id="inputTag" placeholder="Enter age to compare">
+        <button onclick="check()">Compare Age</button>
+        <p id="outputTag"></p>
+    </main>
+</body>
+
+</html>
+<script>
+    let inputElement = document.getElementById('inputTag')
+    let outputElement = document.getElementById('outputTag')
+    let myAge = 25;
+
+    function check() {
+        let yourAge = Number(inputElement.value);
+        if (yourAge >= myAge) {
+            outputElement.innerHTML = `You are ${yourAge - myAge} years older than me.`;
+
+        } else {
+            outputElement.innerHTML = `I am ${myAge - yourAge} years older than you.`;
+        }
+    }
+
+</script>
